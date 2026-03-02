@@ -1,22 +1,23 @@
-# MikroTik Backup Automator
+# 🛡️ MikroTik Backup Automator
 
-Automated configuration backup tool for MikroTik routers using the RouterOS API.
-Designed for ISPs and network administrators managing multiple routers.
+![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
+![MikroTik](https://img.shields.io/badge/RouterOS-API-lightgrey.svg)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
 
-## Features
+> **Never lose a router configuration again.** An automated, scalable backup tool for MikroTik routers designed specifically for ISPs, WISPs, and network administrators managing multiple edge devices.
 
-- Connects to multiple routers simultaneously via RouterOS API
-- Exports full router configuration (`.rsc` format, importable)
-- Organizes backups per router with timestamp
-- Automatic rotation — keeps only the last N backups per router
-- Generates a detailed report after each run (success/failure, version, uptime)
+## 🚀 The Problem it Solves
+Manual backups are time-consuming and prone to human error. This script automates the retrieval of `.rsc` configuration files across your entire network, organizes them with timestamps, and automatically rotates old files to save disk space—ensuring you always have a working config ready for disaster recovery.
 
-## Requirements
+## ✨ Key Features
+* **Parallel Execution:** Connects to multiple routers simultaneously via the RouterOS API.
+* **Smart Rotation:** Keeps only the last `N` backups per router (prevents storage bloat).
+* **Ready to Import:** Exports clean `.rsc` formats for immediate restoration.
+* **Audit Ready:** Generates a detailed post-run report (success/failure, RouterOS version, uptime).
 
-- Python 3.8+
-- MikroTik router with API service enabled
-
-## Installation
+## 🛠️ Requirements & Installation
+* Python 3.8+
+* MikroTik routers with the API service enabled (`/ip service enable api`)
 
 ```bash
 git clone https://github.com/DanieljVargas/mikrotik-backup-automator.git
